@@ -1,0 +1,5 @@
+date,industry_index,employment,new_orders,input_prices,source_note
+# Template for Ai Group Australian Industry Index (monthly, seasonally adjusted; 0 = neutral, <0 contraction, >0 expansion)
+# Format date as YYYY-MM-DD (month-end, e.g., 2026-11-30). Lines starting with # are ignored by the pipeline.
+# Example:
+# 2026-10-31,-14.2,-8.5,-16.1,62.4,Ai Group Australian Industry Index Monthly Release

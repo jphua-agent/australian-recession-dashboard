@@ -1,0 +1,201 @@
+series_code,forecast_date,horizon_months,point_forecast,lower_80,upper_80,lower_95,upper_95,model_name
+recession_stress_composite,2026-12-31,1,64.8744,62.4928,67.256,61.2321,68.5167,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-01-31,2,67.3696,63.3775,71.3617,61.2643,73.4748,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-02-28,3,68.8647,63.4024,74.327,60.511,77.2184,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-03-31,4,69.5621,62.6834,76.4409,59.0422,80.0821,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-04-30,5,69.6344,61.4648,77.8041,57.1403,82.1286,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-05-31,6,69.2291,59.8309,78.6273,54.8561,83.6021,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-06-30,7,68.4721,57.9055,79.0388,52.3121,84.6321,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-07-31,8,67.4703,55.7684,79.1723,49.5741,85.3666,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-08-31,9,66.3136,53.5566,79.0705,46.8038,85.8233,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-09-30,10,65.0761,51.2791,78.8731,43.9758,86.1764,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-10-31,11,63.8184,49.152,78.4849,41.3885,86.2484,Ensemble(ETS-Damped + AR2)
+recession_stress_composite,2027-11-30,12,62.5884,47.0205,78.1562,38.7799,86.3969,Ensemble(ETS-Damped + AR2)
+abs_unemployment_rate,2026-11-30,1,4.8912,4.719,5.0634,4.6279,5.1545,"ETS(A,Ad,N)"
+abs_unemployment_rate,2026-12-31,2,4.9123,4.6734,5.1512,4.5469,5.2777,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-01-31,3,4.9292,4.6402,5.2181,4.4872,5.3711,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-02-28,4,4.9426,4.6043,5.281,4.4252,5.4601,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-03-31,5,4.9534,4.5606,5.3463,4.3526,5.5543,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-04-30,6,4.9621,4.5221,5.402,4.2892,5.6349,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-05-31,7,4.969,4.4802,5.4578,4.2215,5.7165,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-06-30,8,4.9745,4.4347,5.5144,4.1489,5.8001,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-07-31,9,4.9789,4.3992,5.5587,4.0923,5.8656,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-08-31,10,4.9825,4.3683,5.5966,4.0432,5.9217,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-09-30,11,4.9853,4.3376,5.633,3.9948,5.9759,"ETS(A,Ad,N)"
+abs_unemployment_rate,2027-10-31,12,4.9876,4.3128,5.6624,3.9556,6.0196,"ETS(A,Ad,N)"
+abs_underemployment_rate,2026-11-30,1,6.2098,5.9892,6.4304,5.8724,6.5472,"ETS(A,Ad,N)"
+abs_underemployment_rate,2026-12-31,2,6.2098,5.9079,6.5118,5.748,6.6716,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-01-31,3,6.2098,5.8214,6.5982,5.6159,6.8038,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-02-28,4,6.2098,5.7344,6.6852,5.4828,6.9369,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-03-31,5,6.2098,5.655,6.7646,5.3613,7.0583,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-04-30,6,6.2098,5.5932,6.8265,5.2668,7.1529,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-05-31,7,6.2098,5.5464,6.8733,5.1952,7.2245,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-06-30,8,6.2098,5.5107,6.9089,5.1407,7.279,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-07-31,9,6.2098,5.4756,6.944,5.087,7.3327,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-08-31,10,6.2098,5.4425,6.9772,5.0362,7.3834,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-09-30,11,6.2098,5.4119,7.0078,4.9895,7.4301,"ETS(A,Ad,N)"
+abs_underemployment_rate,2027-10-31,12,6.2098,5.3764,7.0433,4.9353,7.4844,"ETS(A,Ad,N)"
+rba_cash_rate,2026-12-31,1,4.985,4.8695,5.1005,4.8083,5.1617,"ETS(A,Ad,N)"
+rba_cash_rate,2027-01-31,2,5.1052,4.92,5.2905,4.8219,5.3886,"ETS(A,Ad,N)"
+rba_cash_rate,2027-02-28,3,5.1918,4.9481,5.4355,4.8191,5.5645,"ETS(A,Ad,N)"
+rba_cash_rate,2027-03-31,4,5.2542,4.9522,5.5562,4.7923,5.716,"ETS(A,Ad,N)"
+rba_cash_rate,2027-04-30,5,5.2991,4.9423,5.6558,4.7534,5.8447,"ETS(A,Ad,N)"
+rba_cash_rate,2027-05-31,6,5.3314,4.9178,5.7449,4.6989,5.9638,"ETS(A,Ad,N)"
+rba_cash_rate,2027-06-30,7,5.3546,4.8819,5.8274,4.6317,6.0776,"ETS(A,Ad,N)"
+rba_cash_rate,2027-07-31,8,5.3714,4.8401,5.9026,4.5589,6.1838,"ETS(A,Ad,N)"
+rba_cash_rate,2027-08-31,9,5.3835,4.7954,5.9715,4.4841,6.2828,"ETS(A,Ad,N)"
+rba_cash_rate,2027-09-30,10,5.3921,4.7495,6.0347,4.4094,6.3749,"ETS(A,Ad,N)"
+rba_cash_rate,2027-10-31,11,5.3984,4.7069,6.0899,4.3408,6.4559,"ETS(A,Ad,N)"
+rba_cash_rate,2027-11-30,12,5.4029,4.6642,6.1416,4.2732,6.5326,"ETS(A,Ad,N)"
+rba_credit_total_yoy,2026-11-30,1,7.9576,7.656,8.2592,7.4964,8.4189,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2026-12-31,2,7.8487,7.3689,8.3286,7.1149,8.5826,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-01-31,3,7.7746,7.1267,8.4225,6.7837,8.7655,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-02-28,4,7.723,6.9332,8.5128,6.5151,8.9309,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-03-31,5,7.6863,6.73,8.6427,6.2237,9.1489,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-04-30,6,7.6599,6.5926,8.7272,6.0276,9.2922,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-05-31,7,7.6406,6.4513,8.8298,5.8218,9.4593,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-06-30,8,7.6264,6.3196,8.9333,5.6278,9.625,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-07-31,9,7.616,6.1953,9.0367,5.4433,9.7888,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-08-31,10,7.6085,6.055,9.1619,5.2327,9.9842,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-09-30,11,7.603,5.9496,9.2564,5.0745,10.1316,Ensemble(ETS-Damped + AR2)
+rba_credit_total_yoy,2027-10-31,12,7.5992,5.8802,9.3182,4.9702,10.2282,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2026-11-30,1,10.7617,9.9987,11.5247,9.5948,11.9286,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2026-12-31,2,10.675,9.4735,11.8764,8.8376,12.5124,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-01-31,3,10.6137,9.0424,12.185,8.2107,13.0168,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-02-28,4,10.5656,8.6741,12.4572,7.6728,13.4584,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-03-31,5,10.5248,8.334,12.7155,7.1743,13.8752,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-04-30,6,10.4883,8.0242,12.9525,6.7198,14.2568,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-05-31,7,10.4548,7.7404,13.1691,6.3036,14.6059,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-06-30,8,10.4233,7.4593,13.3873,5.8903,14.9563,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-07-31,9,10.3935,7.1917,13.5953,5.4968,15.2901,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-08-31,10,10.365,6.9426,13.7873,5.1311,15.5989,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-09-30,11,10.3376,6.6597,14.0156,4.7128,15.9625,Ensemble(ETS-Damped + AR2)
+rba_credit_business_yoy,2027-10-31,12,10.3113,6.4986,14.1239,4.4804,16.1421,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2026-11-30,1,6.462,6.2982,6.6258,6.2115,6.7125,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2026-12-31,2,6.2686,5.9998,6.5374,5.8575,6.6797,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-01-31,3,6.1146,5.7415,6.4876,5.544,6.6851,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-02-28,4,5.9927,5.5249,6.4605,5.2772,6.7082,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-03-31,5,5.8971,5.3345,6.4597,5.0367,6.7575,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-04-30,6,5.8229,5.1671,6.4787,4.8199,6.8259,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-05-31,7,5.7662,5.0226,6.5097,4.629,6.9033,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-06-30,8,5.7237,4.8978,6.5495,4.4607,6.9867,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-07-31,9,5.6928,4.7695,6.6161,4.2808,7.1048,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-08-31,10,5.6714,4.6892,6.6535,4.1694,7.1733,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-09-30,11,5.6576,4.6021,6.7131,4.0434,7.2717,Ensemble(ETS-Damped + AR2)
+rba_credit_housing_yoy,2027-10-31,12,5.6501,4.5202,6.7799,3.9222,7.3779,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_yoy,2026-12-31,3,2.0991,1.2079,2.9904,0.7362,3.4621,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_yoy,2027-03-31,6,2.2219,0.9325,3.5112,0.25,4.1937,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_yoy,2027-06-30,9,2.2866,0.7325,3.8406,-0.0902,4.6633,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_yoy,2027-09-30,12,2.319,0.5719,4.066,-0.3529,4.9908,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_per_capita_yoy,2026-12-31,3,0.6511,-0.2794,1.5817,-0.772,2.0743,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_per_capita_yoy,2027-03-31,6,0.7544,-0.5716,2.0803,-1.2734,2.7822,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_per_capita_yoy,2027-06-30,9,0.8138,-0.7852,2.4128,-1.6316,3.2592,Ensemble(ETS-Damped + AR2)
+rba_real_gdp_per_capita_yoy,2027-09-30,12,0.8464,-0.9851,2.6779,-1.9546,3.6473,Ensemble(ETS-Damped + AR2)
+abs_gdp_per_capita_cvm,2026-12-31,3,25664.0145,25531.2238,25796.8051,25460.9326,25867.0963,"ETS(A,Ad,N)"
+abs_gdp_per_capita_cvm,2027-03-31,6,25664.0145,25470.7277,25857.3012,25368.4137,25959.6152,"ETS(A,Ad,N)"
+abs_gdp_per_capita_cvm,2027-06-30,9,25664.0145,25431.4168,25896.6121,25308.2939,26019.735,"ETS(A,Ad,N)"
+abs_gdp_per_capita_cvm,2027-09-30,12,25664.0145,25370.0543,25957.9746,25214.4499,26113.579,"ETS(A,Ad,N)"
+abs_capex_total_vol,2026-12-31,3,60677.5261,58924.0087,62431.0436,57995.8047,63359.2476,"ETS(A,Ad,N)"
+abs_capex_total_vol,2027-03-31,6,62608.0439,59922.9895,65293.0984,58501.6872,66714.4007,"ETS(A,Ad,N)"
+abs_capex_total_vol,2027-06-30,9,64152.4582,60727.6553,67577.261,58914.7759,69390.1404,"ETS(A,Ad,N)"
+abs_capex_total_vol,2027-09-30,12,65387.9896,61322.2457,69453.7334,59170.0917,71605.8875,"ETS(A,Ad,N)"
+abs_mhsi_yoy_pct,2026-11-30,1,5.3724,3.1362,7.6086,1.9525,8.7923,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2026-12-31,2,5.3261,2.0654,8.5868,0.3394,10.3128,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-01-31,3,5.2894,1.392,9.1868,-0.671,11.2499,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-02-28,4,5.2597,0.71,9.8093,-1.6983,12.2177,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-03-31,5,5.2356,0.1194,10.3518,-2.5889,13.06,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-04-30,6,5.216,-0.3608,10.7927,-3.3128,13.7447,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-05-31,7,5.2001,-0.8671,11.2673,-4.0787,14.4789,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-06-30,8,5.1872,-1.386,11.7605,-4.8655,15.2399,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-07-31,9,5.1768,-1.8408,12.1943,-5.5554,15.909,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-08-31,10,5.1683,-2.0652,12.4018,-5.8941,16.2308,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-09-30,11,5.1615,-2.4214,12.7443,-6.4353,16.7582,Ensemble(ETS-Damped + AR2)
+abs_mhsi_yoy_pct,2027-10-31,12,5.1559,-2.5586,12.8703,-6.6421,16.9539,Ensemble(ETS-Damped + AR2)
+rba_dwelling_approvals,2026-11-30,1,16.5369,15.0166,18.0572,14.2118,18.862,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2026-12-31,2,16.5163,14.6117,18.4209,13.6035,19.4291,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-01-31,3,16.4998,14.2912,18.7084,13.1221,19.8775,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-02-28,4,16.4866,13.9818,18.9914,12.6559,20.3173,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-03-31,5,16.476,13.7641,19.188,12.3285,20.6236,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-04-30,6,16.4676,13.4671,19.468,11.8789,21.0563,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-05-31,7,16.4608,13.2703,19.6513,11.5815,21.3401,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-06-30,8,16.4554,13.027,19.8838,11.2123,21.6986,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-07-31,9,16.4511,12.9074,19.9948,11.0316,21.8706,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-08-31,10,16.4476,12.7287,20.1666,10.7601,22.1351,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-09-30,11,16.4449,12.5152,20.3746,10.435,22.4547,"ETS(A,Ad,N)"
+rba_dwelling_approvals,2027-10-31,12,16.4426,12.3955,20.4898,10.2532,22.6321,"ETS(A,Ad,N)"
+abs_lending_housing_total,2026-12-31,3,70504.0413,66649.4567,74358.6258,64609.0774,76399.0052,"ETS(A,Ad,N)"
+abs_lending_housing_total,2027-03-31,6,61981.5942,56043.914,67919.2743,52900.8724,71062.3159,"ETS(A,Ad,N)"
+abs_lending_housing_total,2027-06-30,9,55163.6365,47818.2047,62509.0682,43929.9861,66397.2868,"ETS(A,Ad,N)"
+abs_lending_housing_total,2027-09-30,12,49709.2703,41148.6994,58269.8413,36617.261,62801.2796,"ETS(A,Ad,N)"
+abs_mean_dwelling_price,2026-12-31,3,1018.7219,1001.8806,1035.5633,992.9658,1044.478,"ETS(A,Ad,N)"
+abs_mean_dwelling_price,2027-03-31,6,993.5018,967.2065,1019.7971,953.2874,1033.7162,"ETS(A,Ad,N)"
+abs_mean_dwelling_price,2027-06-30,9,973.3258,940.6188,1006.0328,923.3057,1023.3458,"ETS(A,Ad,N)"
+abs_mean_dwelling_price,2027-09-30,12,957.1849,920.1674,994.2024,900.5726,1013.7972,"ETS(A,Ad,N)"
+apra_arrears_90plus_pct,2026-09-30,3,1.0128,0.9555,1.07,0.9252,1.1003,"ETS(A,Ad,N)"
+apra_arrears_90plus_pct,2026-12-31,6,1.0141,0.9228,1.1055,0.8744,1.1538,"ETS(A,Ad,N)"
+apra_arrears_90plus_pct,2027-03-31,9,1.0152,0.8971,1.1333,0.8346,1.1958,"ETS(A,Ad,N)"
+apra_arrears_90plus_pct,2027-06-30,12,1.0161,0.8724,1.1597,0.7964,1.2357,"ETS(A,Ad,N)"
+apra_arrears_30_89d_pct,2026-09-30,3,0.5352,0.4698,0.6005,0.4353,0.6351,"ETS(A,Ad,N)"
+apra_arrears_30_89d_pct,2026-12-31,6,0.5351,0.4368,0.6335,0.3847,0.6856,"ETS(A,Ad,N)"
+apra_arrears_30_89d_pct,2027-03-31,9,0.5351,0.4164,0.6538,0.3535,0.7167,"ETS(A,Ad,N)"
+apra_arrears_30_89d_pct,2027-06-30,12,0.5351,0.3999,0.6702,0.3284,0.7417,"ETS(A,Ad,N)"
+rba_consumer_sentiment,2026-12-31,1,79.6339,75.1137,84.1542,72.7209,86.5469,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-01-31,2,80.2518,74.2272,86.2763,71.0382,89.4654,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-02-28,3,80.8659,73.8402,87.8917,70.1211,91.6108,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-03-31,4,81.4329,73.4235,89.4423,69.1838,93.6819,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-04-30,5,81.9618,72.998,90.9256,68.2531,95.6704,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-05-31,6,82.4544,72.8529,92.0559,67.7704,97.1384,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-06-30,7,82.9134,72.6391,93.1876,67.2006,98.6262,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-07-31,8,83.341,72.2204,94.4615,66.3339,100.348,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-08-31,9,83.7393,71.9866,95.4921,65.7654,101.7132,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-09-30,10,84.1104,71.5725,96.6484,64.9357,103.2852,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-10-31,11,84.4562,71.1902,97.7222,64.168,104.7444,Ensemble(ETS-Damped + AR2)
+rba_consumer_sentiment,2027-11-30,12,84.7783,70.994,98.5625,63.6975,105.859,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2026-11-30,1,-4.4705,-8.6785,-0.2625,-10.906,1.9649,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2026-12-31,2,-4.0029,-9.5445,1.5388,-12.4779,4.4722,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-01-31,3,-3.5885,-10.3634,3.1863,-13.9496,6.7725,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-02-28,4,-3.2217,-11.0941,4.6507,-15.2613,8.8178,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-03-31,5,-2.897,-11.8773,6.0833,-16.6309,10.8369,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-04-30,6,-2.6095,-12.3641,7.1451,-17.5276,12.3086,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-05-31,7,-2.3549,-12.8958,8.186,-18.4755,13.7657,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-06-30,8,-2.1296,-13.3435,9.0843,-19.2794,15.0202,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-07-31,9,-1.9301,-13.6994,9.8393,-19.9294,16.0692,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-08-31,10,-1.7534,-14.0639,10.557,-20.5803,17.0734,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-09-30,11,-1.5971,-14.3605,11.1663,-21.1166,17.9225,Ensemble(ETS-Damped + AR2)
+rba_business_conditions,2027-10-31,12,-1.4586,-14.7473,11.8301,-21.7816,18.8643,Ensemble(ETS-Damped + AR2)
+rba_commodity_aud,2026-12-31,1,107.0098,104.104,109.9156,102.5658,111.4538,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-01-31,2,106.7776,102.2344,111.3209,99.8295,113.7258,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-02-28,3,106.5919,100.7167,112.4672,97.6067,115.5772,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-03-31,4,106.4433,99.4616,113.4251,95.7659,117.1208,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-04-30,5,106.3245,98.3957,114.2533,94.1987,118.4503,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-05-31,6,106.2294,97.4568,115.0019,92.8132,119.6456,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-06-30,7,106.1533,96.5641,115.7425,91.4882,120.8184,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-07-31,8,106.0924,95.7924,116.3924,90.3402,121.8446,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-08-31,9,106.0437,94.9059,117.1816,89.0102,123.0773,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-09-30,10,106.0048,94.19,117.8196,87.9359,124.0737,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-10-31,11,105.9736,93.4763,118.471,86.8609,125.0863,"ETS(A,Ad,N)"
+rba_commodity_aud,2027-11-30,12,105.9487,92.9093,118.9881,86.007,125.8904,"ETS(A,Ad,N)"
+rba_aud_usd,2026-12-31,1,0.6643,0.6357,0.6929,0.6205,0.7081,"ETS(A,Ad,N)"
+rba_aud_usd,2027-01-31,2,0.6643,0.624,0.7046,0.6027,0.7259,"ETS(A,Ad,N)"
+rba_aud_usd,2027-02-28,3,0.6643,0.6156,0.713,0.5898,0.7388,"ETS(A,Ad,N)"
+rba_aud_usd,2027-03-31,4,0.6643,0.6081,0.7205,0.5783,0.7503,"ETS(A,Ad,N)"
+rba_aud_usd,2027-04-30,5,0.6643,0.6014,0.7272,0.5681,0.7605,"ETS(A,Ad,N)"
+rba_aud_usd,2027-05-31,6,0.6643,0.5954,0.7332,0.5589,0.7697,"ETS(A,Ad,N)"
+rba_aud_usd,2027-06-30,7,0.6643,0.5887,0.7399,0.5486,0.78,"ETS(A,Ad,N)"
+rba_aud_usd,2027-07-31,8,0.6643,0.5835,0.7451,0.5407,0.7879,"ETS(A,Ad,N)"
+rba_aud_usd,2027-08-31,9,0.6643,0.5774,0.7512,0.5314,0.7972,"ETS(A,Ad,N)"
+rba_aud_usd,2027-09-30,10,0.6643,0.5726,0.756,0.524,0.8046,"ETS(A,Ad,N)"
+rba_aud_usd,2027-10-31,11,0.6643,0.5677,0.7609,0.5166,0.812,"ETS(A,Ad,N)"
+rba_aud_usd,2027-11-30,12,0.6643,0.5637,0.7649,0.5105,0.8181,"ETS(A,Ad,N)"
+sahm_indicator,2026-11-30,1,0.6708,0.6134,0.7282,0.583,0.7586,Derived from Unemployment Forecast
+sahm_indicator,2026-12-31,2,0.7276,0.5906,0.8646,0.518,0.9372,Derived from Unemployment Forecast
+sahm_indicator,2027-01-31,3,0.7488,0.5155,0.9822,0.3919,1.1057,Derived from Unemployment Forecast
+sahm_indicator,2027-02-28,4,0.7049,0.4162,0.9937,0.2633,1.1465,Derived from Unemployment Forecast
+sahm_indicator,2027-03-31,5,0.5768,0.2367,0.9168,0.0567,1.0969,Derived from Unemployment Forecast
+sahm_indicator,2027-04-30,6,0.5571,0.1667,0.9475,0.0,1.1542,Derived from Unemployment Forecast
+sahm_indicator,2027-05-31,7,0.5112,0.0706,0.9517,0.0,1.1849,Derived from Unemployment Forecast
+sahm_indicator,2027-06-30,8,0.5182,0.0287,1.0077,0.0,1.2668,Derived from Unemployment Forecast
+sahm_indicator,2027-07-31,9,0.4327,0.0,0.9688,0.0,1.2526,Derived from Unemployment Forecast
+sahm_indicator,2027-08-31,10,0.3412,0.0,0.9191,0.0,1.225,Derived from Unemployment Forecast
+sahm_indicator,2027-09-30,11,0.2236,0.0,0.8374,0.0,1.1624,Derived from Unemployment Forecast
+sahm_indicator,2027-10-31,12,0.1525,0.0,0.7406,0.0,1.052,Derived from Unemployment Forecast

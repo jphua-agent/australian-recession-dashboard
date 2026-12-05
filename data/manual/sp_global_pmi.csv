@@ -1,0 +1,5 @@
+date,manufacturing_pmi,services_pmi,composite_pmi,source_note
+# Template for S&P Global Australia PMI (monthly, 50 = neutral; <50 contraction, >50 expansion)
+# Format date as YYYY-MM-DD (month-end, e.g., 2026-11-30). Lines starting with # are ignored by the pipeline.
+# Example:
+# 2026-10-31,49.7,51.2,50.8,S&P Global Australia PMI Flash/Final Release

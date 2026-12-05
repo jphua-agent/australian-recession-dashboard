@@ -1,0 +1,5 @@
+date,combined_capitals_pct,sydney_pct,melbourne_pct,brisbane_pct,adelaide_pct,total_auctions,source_note
+# Template for Australian Capital City Auction Clearance Rates (weekly or monthly; aggregated to monthly average by pipeline)
+# Format date as YYYY-MM-DD (week-end or month-end). Values in percent (0-100). Lines starting with # are ignored.
+# Example:
+# 2026-10-31,61.8,63.2,60.5,64.1,71.0,2480,CoreLogic / Domain Final Auction Clearance Report
